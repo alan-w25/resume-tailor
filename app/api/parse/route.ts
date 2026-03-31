@@ -37,15 +37,28 @@ export async function POST(request: NextRequest) {
       ],
     });
 
-    const responseText =
+    let responseText =
       response.content[0].type === 'text' ? response.content[0].text : '';
+
+    // Remove markdown code blocks if present
+    if (responseText.startsWith('```')) {
+      const match = responseText.match(/```(?:json)?\n?([\s\S]*?)\n?```/);
+      if (match) {
+        responseText = match[1];
+      }
+    }
 
     let parsedData: ParsedResume;
     try {
       parsedData = JSON.parse(responseText);
     } catch (error) {
+      console.error('JSON parse error:', error);
+      console.error('Response text:', responseText.substring(0, 500));
       return NextResponse.json(
-        { success: false, error: 'Failed to parse resume as JSON' },
+        {
+          success: false,
+          error: 'Failed to parse resume as JSON. The model may have returned invalid JSON.'
+        },
         { status: 500 }
       );
     }

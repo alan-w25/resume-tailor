@@ -47,7 +47,7 @@ ${jobDescription}
 Generate a tailored LaTeX resume that emphasizes relevant experiences and skills for this role. Output only the complete LaTeX document, ready to compile.`;
 
     const response = await client.messages.create({
-      model: 'claude-sonnet-4-5-20241022',
+      model: 'claude-sonnet-4-6',
       max_tokens: 8192,
       temperature: 0.3,
       system: systemPrompt,

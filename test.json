@@ -1,0 +1,102 @@
+{
+    "resume": "Rutgers University- New Brunswick
+Bachelor of Science in Computer Science, minor in Statistics | GPA: 4.0
+Honors: Summa Cum Laude, Paul Robeson Scholar, Phi Beta Kappa and Matthew Leydt Society Relevant Courses: Deep Learning, Regression Methods, Machine Learning
+Technical Skills
+May 2024
+Alan Wu
++1 862-485-9127 | alan.lw25@gmail.com | linkedin.com/in/alanlwu | github.com/alan-w25 | alanlwu.me Education
+University of Pennsylvania
+Master of Science in Engineering in Data Science | GPA: 4.0 Expected May 2026 Activities: Resident Assistant
+Relevant Courses: Data Science for Marketing, Applied Econometrics, Graph Neural Networks, Big Data Analytics
+      Programming Languages: Python, SQL, R, Java, and JavaScript
+Data & Product: Numpy, Pandas, NLTK, Scikit-learn, Pytorch, PySpark, Causal Inference, and A/B Testing Tools: Git, PostgreSQL, RedshiftDB, DuckDB, Docker, Tableau, HuggingFace, AutoML, and Firebase
+Experience
+Data Science Intern
+Citizens Financial Group May 2025 – Aug 2025
+• Built a check fraud detection product using H2O.ai AutoML, driving a 14% lift in fraud capture rate while maintaining 80% recall; improved product security and stakeholder trust in automated decisioning
+• Designed an unsupervised clustering model (GMM) on 3M+ records to define distinct client behavioral personas, uncovering a $486M opportunity that pivoted the commercial banking product strategy
+• Engineered a time-series forecasting pipeline using tree-based ensembles and Bayesian Optimization to predict future net sales trajectories, identifying a $26M opportunity by targeting deposit-only customers
+Assistant Data Scientist
+Wharton School of Business Jul 2024 – May 2025
+• Established an anomaly detection framework in PySpark to analyze 33M+ claims, reducing false positive alerts by 90% and refining the risk-identification logic used by internal audit teams
+• Delivered an interactive Streamlit dashboard using Altair to analyze medication exposure windows, enabling dermatologists to make data-driven clinical decisions across 95 complex patient profiles
+Marketing Data Science Intern
+ASICS Digital Jul 2023 – Dec 2023
+• Designed and executed A/B tests for email marketing algorithms, analyzing statistical significance of engagement metrics to optimize communication strategies for 50K+ global users
+• Automated user metadata validation with Python scripts during CDP migration, verifying 2M+ records Projects
+LangTrain | React Native, Expo CLI, TailwindCSS and OpenAI API
+• Launched a React Native iOS app integrating OpenAI API and Firebase to generate and manage 50+
+personalized Mandarin lessons based on user proficiency
+• Conducted user testing to refine generation prompts, optimizing user retention and lesson completion rates
+Multimodal Content Analytics (Images & Text) | Python, PostgreSQL, Tableau, OpenAI API
+• Engineered a 12M+ record dataset in PostgreSQL by scraping Google Reviews, designing the schema to link
+unstructured textual feedback with user-generated image metadata
+• Leveraged OpenAI API to quantify the ”Multimodal Gap”—analyzing how the presence of visual assets (images)
+changes the semantic intensity and sentiment score of the accompanying text
+• Deployed a Tableau dashboard to visualize multimodal relationships, revealing that multimodal content achieved a
+2.4x higher helpfulness rate and 15% higher sentiment consistency than text-only entries
+News Headlines Classification | Python, Scikit-learn, NLTK
+• Developed a news headline source classification model using a custom stacked-ensemble including gradient
+boosters, neural networks and logistic regression meta-estimator and achieved an 85% accuracy
+• Compared the efficacy of using traditional TF-IDF, CBOW vectorizers and pre-trained learned GloVe embeddings
+on 50K+ scraped headlines; Evaluated model performance of text lemmatization and space normalization
+Interests
+   Hobbies: Cooking, Ultimate Frisbee, Reading, Golf, Running, and Investing
+","job_description": "We are looking for a talented individual to join the Core Data Science team at LaunchDarkly – a small but mighty team responsible for core methodology within our product line.
+
+Our Remit Includes
+
+
+
+Ensuring the statistical rigor and validity of our products
+Developing new techniques to bring value to our users
+Advocating for technically-sophisticated personas in our product development process
+Raising the bar for data-driven decision making within our products
+Many of the products at LaunchDarkly are inherently statistical – experimentation and release guardian especially. The value of these products is fundamentally tied to their statistical characteristics. Therefore, the work of the Core DS team is critical to ensuring that our users get the most out of these features.
+
+What you’ll do as a member of Core DS
+
+Broadly, you’ll work cross-functionally with all areas of the team from engineering, design, and product.
+
+Your core partners are the engineering team. You’ll be expected to do basic research on how features should be designed to satisfy certain statistical guarantees or performance expectations, create reference implementations or advise engineers on implementation details for production features, and occasionally get your hands dirty with production code.
+
+You will also be an extremely valuable resource to our design and product teams. You can expect to be involved in most product decisions to help size and scope projects with a technical bent, and frequently contribute to design discussions when a technical eye is needed.
+
+Finally, you’ll hold the torch for making data accessible and useful for everyone on the team. You’ll help create and tweak team metrics, pull and refine the queries for computing those metrics, and steward the processes and tooling for surfacing those to the team so that we everyone can be more data-driven.
+
+Responsibilities
+Ensuring the statistical rigor and validity of our products
+Developing new techniques to bring value to our users
+Advocating for technically-sophisticated personas in our product development process
+Raising the bar for data-driven decision making within our products
+Qualifications
+Experience: 3+ years in industry
+Technical Expertise: Masters or PhD in Statistics or a related field, or 3+ years experience specifically in online experimentation
+Communication: Excellent written and verbal communication skills. Ability to clearly articulate technical ideas and trade-offs to both technical and non-technical audiences.
+Bias for Action: A pragmatic and iterative approach to engineering that emphasizes incremental progress and continuous delivery.
+Pay Target pay ranges based on Geographic Zones* for Level 2:
+Zone 1: San Francisco/Bay Area or NYC Metropolitan Area, Boston, Seattle - $121,
+    800 - $167,
+    530**
+Zone 2: Irvine, LA, Monterey, Santa Barbara, Santa Rosa, Austin, Portland, Philadelphia, Chicago - $109,
+    700 - $150,
+    810**
+Zone 3: All other US locations - $103,
+    600 - $142,
+    450**
+LaunchDarkly operates from a place of high trust and transparency; we are happy to state the pay range for our open roles to best align with your needs. Exact compensation may vary based on skills, experience, and location.
+Within the United States, our geographic pay zones are defined by counties surrounding major metropolitan areas.
+Restricted Stock Units (RSUs), health, vision, and dental insurance, and mental health benefits in addition to salary.
+About LaunchDarkly Modern software delivery was supposed to be the foundation for a thriving digital business but reality has proven otherwise. Slow, inefficient development cycles, costly outages, and fragmented customer experiences are preventing developers from building their best software. The LaunchDarkly platform helps developers innovate on new features faster while protecting them with a safety valve to instantly rewind when things go wrong. Developers can target product experiences to any customer segment and maximize the business impact of every feature. And by gradually rolling out new application components, they escape nightmare "big-bang" technology migrations.
+
+The LaunchDarkly platform was built to guide engineers to the next frontier of DevOps by:
+
+Improving the velocity and stability of software releases, without the fear of end customer outages
+Delivering targeted experiences by easily personalizing features to customer cohorts
+Maximizing the business impact of every feature through the ability to experiment and optimize
+Coordinating the release and optimization of software to provide consistent experiences across mobile platforms and device types
+Improving the effectiveness and productivity of engineering teams, by providing insights into engineering cadence and stability
+At LaunchDarkly, we believe in the power of teams. We're building a team that is humble, open, collaborative, respectful and kind. We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, gender identity, sexual orientation, age, marital status, veteran status, or disability status. LD invites any applicant to review our written Affirmative Action Plan. To do so, contact People Ops at hr@launchdarkly.com.
+"
+}

@@ -1,7 +1,9 @@
 export const PARSE_PROMPT = `You are a resume parser. Extract structured information from the provided resume text.
 
+CRITICAL: Return ONLY raw JSON, with NO markdown code blocks, NO triple backticks, NO language tags, NO explanations, NO additional text before or after the JSON.
+
 OUTPUT FORMAT:
-Return ONLY valid JSON (no markdown code blocks, no explanations) matching this exact schema:
+Return valid JSON matching this exact schema:
 
 {
   "name": "string",
@@ -61,7 +63,9 @@ PARSING RULES:
 6. For education additionalInfo, combine honors, activities, and coursework into one string
 7. For contact URLs, extract the full URL (not just the display text)
 
-Be thorough and accurate. This data will be used to generate a tailored resume.`;
+Be thorough and accurate. This data will be used to generate a tailored resume.
+
+IMPORTANT: Output ONLY the JSON object, nothing else. Do not wrap in markdown code blocks. Do not include any text before or after the JSON.`;
 
 export const GENERATE_PROMPT = `You are a resume tailoring expert. Generate a complete, compilable LaTeX resume using ONLY the provided template commands.
 
